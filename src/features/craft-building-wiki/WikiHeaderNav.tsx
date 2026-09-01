@@ -1,6 +1,6 @@
 import React from 'react';
 import { CatalogDomain } from './wikiConstants';
-import { Hammer, Home, Wrench, FlaskConical, Waves, Sparkles } from 'lucide-react';
+import { Hammer, Home, Wrench, FlaskConical, Waves, Utensils, Sparkles } from 'lucide-react';
 import { useLanguage } from '../../i18n/LanguageContext';
 
 interface WikiHeaderNavProps {
@@ -34,7 +34,7 @@ export const WikiHeaderNav: React.FC<WikiHeaderNavProps> = ({
           </p>
         </div>
 
-        {/* 5-Domain Tab Switcher */}
+        {/* 6-Domain Tab Switcher */}
         <div className="flex items-center gap-1 bg-[#13181b] p-1.5 rounded-2xl border border-white/15 overflow-x-auto scrollbar-none flex-shrink-0">
           <button
             onClick={() => onSwitchMode('crafting')}
@@ -60,6 +60,19 @@ export const WikiHeaderNav: React.FC<WikiHeaderNavProps> = ({
           >
             <Home className="w-3.5 h-3.5" />
             <span>{t('wiki_tab_buildings')}</span>
+          </button>
+
+          <button
+            onClick={() => onSwitchMode('food')}
+            data-wiki-tab="food"
+            className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition-all whitespace-nowrap ${
+              activeMode === 'food'
+                ? 'bg-emerald-500 text-black shadow-lg shadow-emerald-500/25'
+                : 'text-[#c4b5a0] hover:text-white hover:bg-white/5'
+            }`}
+          >
+            <Utensils className="w-3.5 h-3.5" />
+            <span>{t('wiki_tab_food', 'Food & Cooking')}</span>
           </button>
 
           <button

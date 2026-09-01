@@ -2,8 +2,9 @@ import { TranslationDictionary } from '../types';
 
 export const de: TranslationDictionary = {
   nav_journal: 'Fisch-Tagebuch',
-  nav_calendar: 'Kalender (28 Tage)',
+  nav_calendar: '28-Tage-Kalender',
   nav_map: 'Inselkarte',
+  nav_live_map: 'Live-Radar',
   nav_altars: 'Tempelaltäre',
   nav_mastery: 'Meisterschaft',
   nav_pins: 'Karten-Pins',
@@ -116,6 +117,7 @@ export const de: TranslationDictionary = {
   wiki_subtitle: 'Umfassender Katalog herstellbarer Gegenstände, Farmgebäude, Ausbaustufen, Freischaltkriterien und Projektplaner.',
   wiki_tab_crafting: 'Herstellungsrezepte',
   wiki_tab_buildings: 'Farmgebäude & Upgrades',
+  wiki_tab_food: 'Essen & Kochen',
   wiki_tab_tools: 'Werkzeuge & Upgrades',
   wiki_tab_lab: 'Labor & Forschung',
   wiki_tab_ocean: 'Ozean & Tauchen',

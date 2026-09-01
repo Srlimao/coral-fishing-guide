@@ -10,7 +10,10 @@ export type UnlockSourceType =
   | 'TownRank'
   | 'Lab'
   | 'Altar'
-  | 'Quest';
+  | 'Quest'
+  | 'TV Show'
+  | 'Mastery'
+  | 'Learning & Kitchen';
 
 export interface MaterialRequirement {
   name: string;
@@ -160,9 +163,43 @@ export interface OceanTechInfo {
   tiers: OceanTechTier[];
 }
 
+export type CookingUtensil =
+  | 'Chef Knife'
+  | 'Ceramic Bowl'
+  | 'Seasoning Set'
+  | 'Grill'
+  | 'Blender'
+  | 'Pot'
+  | 'Skillet'
+  | 'Frying Pan'
+  | 'Oven';
+
+export interface FoodBuff {
+  type: string;
+  level: number;
+  duration: number;
+}
+
+export interface FoodRecipe {
+  id: string;
+  key: string;
+  name: string;
+  category: string;
+  utensil: CookingUtensil;
+  utensils: string[];
+  ingredients: MaterialRequirement[];
+  stamina: number;
+  health: number;
+  sellPrice: number;
+  description: string;
+  buffs: FoodBuff[];
+  unlock: UnlockCriteria;
+  iconEmoji: string;
+}
+
 export interface PlannerItem {
   id: string; // unique cart entry ID
-  type: 'crafting' | 'building' | 'tool' | 'lab' | 'ocean';
+  type: 'crafting' | 'building' | 'tool' | 'lab' | 'ocean' | 'food';
   targetId: string;
   tierIndex?: number;
   quantity: number;
@@ -178,3 +215,4 @@ export interface AggregatedMaterial {
   source?: string;
   iconEmoji?: string;
 }
+

@@ -1,6 +1,19 @@
 import { UnlockSourceType } from './types';
 
-export type CatalogDomain = 'crafting' | 'buildings' | 'tools' | 'lab' | 'ocean';
+export type CatalogDomain = 'crafting' | 'buildings' | 'tools' | 'lab' | 'ocean' | 'food';
+
+export const FOOD_CATEGORIES = [
+  'All',
+  'Chef Knife',
+  'Ceramic Bowl',
+  'Seasoning Set',
+  'Grill',
+  'Blender',
+  'Pot',
+  'Skillet',
+  'Frying Pan',
+  'Oven'
+];
 
 export const CRAFTING_CATEGORIES = [
   'All',

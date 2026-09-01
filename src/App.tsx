@@ -11,6 +11,7 @@ import { GearSelector } from './features/gear/GearSelector';
 import { FishListView } from './features/fish-list/FishListView';
 import { SeasonalCalendarView } from './features/calendar/SeasonalCalendarView';
 import { InteractiveMapView } from './features/map/InteractiveMapView';
+import { LiveMapView } from './features/live-map/LiveMapView';
 import { MapEditorBackofficeView } from './features/map/MapEditorBackofficeView';
 import { OfferingsTrackerView } from './features/bundles/OfferingsTrackerView';
 import { FishingStatsView } from './features/stats/FishingStatsView';
@@ -36,8 +37,8 @@ const MainLayout: React.FC = () => {
       {/* 2. Center Column: Main Content Area */}
       <div className="flex-1 flex flex-col justify-between min-w-0 min-h-screen">
         <main className="p-4 sm:p-6 space-y-6 flex-1 w-full max-w-[1800px] mx-auto">
-          {/* Top Controls only for Non-Catalog, Non-Backoffice, Non-Trivia, Non-Crafting, Non-Save-Editor tabs */}
-          {activeTab !== 'catalog' && activeTab !== 'backoffice' && activeTab !== 'trivia' && activeTab !== 'crafting' && activeTab !== 'save-editor' && (
+          {/* Top Controls only for Non-Catalog, Non-Backoffice, Non-Trivia, Non-Crafting, Non-Save-Editor, Non-Live-Map tabs */}
+          {activeTab !== 'catalog' && activeTab !== 'backoffice' && activeTab !== 'trivia' && activeTab !== 'crafting' && activeTab !== 'save-editor' && activeTab !== 'live-map' && (
             <div className="space-y-4">
               <TimeWeatherBar />
               {activeTab === 'map' && <GearSelector />}
@@ -49,6 +50,7 @@ const MainLayout: React.FC = () => {
           {activeTab === 'crafting' && <CraftBuildingWikiView />}
           {activeTab === 'calendar' && <SeasonalCalendarView />}
           {activeTab === 'map' && <InteractiveMapView />}
+          {activeTab === 'live-map' && <LiveMapView />}
           {activeTab === 'backoffice' && <MapEditorBackofficeView />}
           {activeTab === 'bundles' && <OfferingsTrackerView />}
           {activeTab === 'stats' && <FishingStatsView />}

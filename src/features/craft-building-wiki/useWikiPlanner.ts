@@ -193,6 +193,37 @@ export function useWikiPlanner() {
     });
   }, []);
 
+  const addFoodItem = useCallback((
+    foodId: string,
+    name: string,
+    materials: MaterialRequirement[],
+    quantity = 1
+  ) => {
+    setPlannerItems(prev => {
+      const existing = prev.find(
+        item => item.type === 'food' && item.targetId === foodId
+      );
+      if (existing) {
+        return prev.map(item =>
+          item.id === existing.id
+            ? { ...item, quantity: item.quantity + quantity }
+            : item
+        );
+      }
+      const newItem: PlannerItem = {
+        id: `food_${foodId}_${Date.now()}`,
+        type: 'food',
+        targetId: foodId,
+        name,
+        goldCost: 0,
+        materials,
+        quantity,
+        completed: false
+      };
+      return [...prev, newItem];
+    });
+  }, []);
+
   const updateQuantity = useCallback((id: string, newQty: number) => {
     if (newQty <= 0) {
       setPlannerItems(prev => prev.filter(item => item.id !== id));
@@ -242,6 +273,7 @@ export function useWikiPlanner() {
     addToolItem,
     addLabItem,
     addOceanItem,
+    addFoodItem,
     updateQuantity,
     removeItem,
     toggleComplete,

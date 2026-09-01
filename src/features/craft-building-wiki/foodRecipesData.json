@@ -1,0 +1,3720 @@
+[
+  {
+    "id": "item_80003",
+    "key": "Mooncake",
+    "name": "Mooncake",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 100,
+    "health": 50,
+    "sellPrice": 58,
+    "description": "A delicacy traditionally enjoyed in Fall.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80045",
+    "key": "Smoothies",
+    "name": "Smoothie",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fruit",
+        "name": "Any Fruit",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 40,
+    "sellPrice": 8,
+    "description": "A refreshing meal you can drink.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80014",
+    "key": "FruitTart",
+    "name": "Fruit tart",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fruit",
+        "name": "Any Fruit",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_fruit",
+        "name": "Any Fruit",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 175,
+    "health": 115,
+    "sellPrice": 70,
+    "description": "It’s full of color.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80008",
+    "key": "Sushi",
+    "name": "Sushi",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 245,
+    "health": 235,
+    "sellPrice": 46,
+    "description": "A bite of raw fish on a bed of fluffy rice.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_80009",
+    "key": "Sashimi",
+    "name": "Sashimi",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 120,
+    "health": 135,
+    "sellPrice": 50,
+    "description": "Raw fish with a side of spicy green paste.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_80018",
+    "key": "BananaFritter",
+    "name": "Banana fritter",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 95,
+    "health": 30,
+    "sellPrice": 83,
+    "description": "It’s sweet and mushy on the inside.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80019",
+    "key": "Pancakes",
+    "name": "Pancakes",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_fruit",
+        "name": "Any Fruit",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 110,
+    "health": 80,
+    "sellPrice": 140,
+    "description": "Fluffy flat cakes.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80044",
+    "key": "SauteedChard",
+    "name": "Sauteed chard",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 165,
+    "health": 145,
+    "sellPrice": 93,
+    "description": "Dark leafy greens sauteed in oil.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80058",
+    "key": "GrilledFish",
+    "name": "Grilled fish",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 60,
+    "health": 70,
+    "sellPrice": 23,
+    "description": "Tender and flaky, grilled to perfection.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80057",
+    "key": "HerbedTempeh",
+    "name": "Herbed tempeh",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [],
+    "stamina": 180,
+    "health": 160,
+    "sellPrice": 67,
+    "description": "Fermented soybean flavored with herbs.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80023",
+    "key": "HawaiianPizza",
+    "name": "Hawaiian pizza",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 215,
+    "health": 190,
+    "sellPrice": 213,
+    "description": "The perfect summer meal.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80079",
+    "key": "Pizza",
+    "name": "Pizza",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 150,
+    "health": 130,
+    "sellPrice": 150,
+    "description": "The ultimate comfort food.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80004",
+    "key": "RedVelvetCake",
+    "name": "Red velvet cake",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 125,
+    "health": 75,
+    "sellPrice": 131,
+    "description": "A velvety soft dessert.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80005",
+    "key": "Cookies",
+    "name": "Cookies",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 55,
+    "health": 40,
+    "sellPrice": 128,
+    "description": "A plate of chewy cookies.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80013",
+    "key": "PineappleUpsideDown",
+    "name": "Pineapple upside-down cake",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 270,
+    "health": 210,
+    "sellPrice": 143,
+    "description": "There are slices of pineapple on top.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80025",
+    "key": "PumpkinPie",
+    "name": "Pumpkin pie",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 195,
+    "health": 105,
+    "sellPrice": 123,
+    "description": "A Fall treat.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80001",
+    "key": "Bread",
+    "name": "Bread",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 25,
+    "health": 5,
+    "sellPrice": 20,
+    "description": "A light and crusty loaf of bread.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80006",
+    "key": "BasilPestoPasta",
+    "name": "Basil pesto pasta",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 275,
+    "health": 245,
+    "sellPrice": 69,
+    "description": "This tasty meal is a kid-pleaser.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80007",
+    "key": "Gnocchi",
+    "name": "Gnocchi",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 260,
+    "health": 215,
+    "sellPrice": 205,
+    "description": "Lumps of potato pasta covered in zesty tomato sauce.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80017",
+    "key": "Edamame",
+    "name": "Edamame",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [],
+    "stamina": 45,
+    "health": 35,
+    "sellPrice": 30,
+    "description": "A healthy snack option.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_80026",
+    "key": "TomatoSoup",
+    "name": "Tomato soup",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 50,
+    "health": 40,
+    "sellPrice": 17,
+    "description": "A simple and comforting lunch.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80015",
+    "key": "SeafoodRamen",
+    "name": "Seafood ramen",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mussel",
+        "name": "Any Mussel",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 155,
+    "health": 140,
+    "sellPrice": 73,
+    "description": "The perfect meal for cold nights.",
+    "buffs": [
+      {
+        "type": "DivingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80016",
+    "key": "VeggieRamen",
+    "name": "Veggie ramen",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 100,
+    "health": 80,
+    "sellPrice": 70,
+    "description": "It’s delicious and very filling.",
+    "buffs": [
+      {
+        "type": "DivingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80020",
+    "key": "Omurice",
+    "name": "Omurice",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 425,
+    "health": 380,
+    "sellPrice": 110,
+    "description": "An omelet made with fried rice and ketchup.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80064",
+    "key": "SmokedSalmon",
+    "name": "Smoked salmon",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [],
+    "stamina": 70,
+    "health": 80,
+    "sellPrice": 31,
+    "description": "Pink and smoky-tasting.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80010",
+    "key": "FishTaco",
+    "name": "Fish taco",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_mayonnaise",
+        "name": "Any Mayonnaise",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 145,
+    "health": 120,
+    "sellPrice": 75,
+    "description": "A fresh bite of the ocean.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80011",
+    "key": "VeganTaco",
+    "name": "Vegan taco",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 160,
+    "health": 70,
+    "sellPrice": 45,
+    "description": "A quick meal packed with nature’s goodness.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80012",
+    "key": "Burrito",
+    "name": "Burrito",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 180,
+    "health": 110,
+    "sellPrice": 102,
+    "description": "A hearty meal.",
+    "buffs": [
+      {
+        "type": "AddDefensePercentage",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_41035",
+    "key": "WasabiPaste",
+    "name": "Wasabi paste",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [],
+    "stamina": 30,
+    "health": 25,
+    "sellPrice": 28,
+    "description": "A zingy condiment.",
+    "buffs": [
+      {
+        "type": "Burn",
+        "level": 1,
+        "duration": 30
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80041",
+    "key": "GreenSmoothies",
+    "name": "Green smoothie",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 35,
+    "health": 30,
+    "sellPrice": 8,
+    "description": "A refreshing drink of nutritious green goodness.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80034",
+    "key": "EggplantLasagna",
+    "name": "Eggplant lasagna",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 150,
+    "health": 125,
+    "sellPrice": 118,
+    "description": "Cheesy layers of eggplant and pasta.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80037",
+    "key": "CauliflowerCasserole",
+    "name": "Cauliflower casserole",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 395,
+    "health": 410,
+    "sellPrice": 145,
+    "description": "A creamy white dish of baked cruciferous veggies.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80042",
+    "key": "SpringFrittata",
+    "name": "Spring frittata",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 80,
+    "health": 65,
+    "sellPrice": 33,
+    "description": "A little Spring in every bite.",
+    "buffs": [
+      {
+        "type": "AddDefensePercentage",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80047",
+    "key": "JackfruitCasserole",
+    "name": "Jackfruit casserole",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 290,
+    "health": 260,
+    "sellPrice": 132,
+    "description": "It has a chewy texture and a soft crust.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80059",
+    "key": "WildMushroomPolenta",
+    "name": "Wild mushroom polenta",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 95,
+    "health": 90,
+    "sellPrice": 32,
+    "description": "Mushy corn with bits of mushroom.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80039",
+    "key": "Falafel",
+    "name": "Falafel",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 100,
+    "health": 85,
+    "sellPrice": 88,
+    "description": "Tasty fried balls made from chickpeas.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80030",
+    "key": "Hashbrown",
+    "name": "Hash browns",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "generic_egg",
+        "name": "Generic Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 235,
+    "health": 160,
+    "sellPrice": 80,
+    "description": "Deliciously greasy fried potatoes.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80040",
+    "key": "FriedRice",
+    "name": "Fried rice",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 310,
+    "health": 255,
+    "sellPrice": 68,
+    "description": "A traditional comfort food.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80055",
+    "key": "CornOnTheCob",
+    "name": "Corn on the cob",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 50,
+    "health": 40,
+    "sellPrice": 80,
+    "description": "Juicy grilled kernels bursting with flavor.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80056",
+    "key": "SummerBurger",
+    "name": "Summer burger",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 305,
+    "health": 235,
+    "sellPrice": 201,
+    "description": "A grilled patty with all the fixings.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80024",
+    "key": "AssortedGrilledPlatter",
+    "name": "Assorted grilled platter",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "any_honey",
+        "name": "Any Honey",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 160,
+    "health": 150,
+    "sellPrice": 38,
+    "description": "Nutritious and colorful. Yum!",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80032",
+    "key": "RoastedMushroom",
+    "name": "Roasted mushroom",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 185,
+    "health": 155,
+    "sellPrice": 165,
+    "description": "It smells herby.",
+    "buffs": [
+      {
+        "type": "MiningProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80053",
+    "key": "SlimyOkra",
+    "name": "Slimy okra",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [],
+    "stamina": 80,
+    "health": 30,
+    "sellPrice": 32,
+    "description": "It’s slimy!",
+    "buffs": [
+      {
+        "type": "MiningProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_80060",
+    "key": "OvenBakedRisotto",
+    "name": "Oven-baked risotto",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 270,
+    "health": 230,
+    "sellPrice": 191,
+    "description": "A warm, creamy rice dish.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80046",
+    "key": "ChocolateChipMuffins",
+    "name": "Chocolate chip muffins",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 100,
+    "health": 55,
+    "sellPrice": 85,
+    "description": "It’s very sweet.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80048",
+    "key": "HotCocoa",
+    "name": "Hot cocoa",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 45,
+    "health": 45,
+    "sellPrice": 83,
+    "description": "A hug in a cup.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80072",
+    "key": "SmokedFish",
+    "name": "Smoked fish",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 60,
+    "health": 70,
+    "sellPrice": 24,
+    "description": "Cured fish. It smells wonderful.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80028",
+    "key": "Stew",
+    "name": "Stew",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 230,
+    "health": 210,
+    "sellPrice": 58,
+    "description": "A hearty meal in a bowl.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80029",
+    "key": "ClamChowder",
+    "name": "Clam chowder",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_clam",
+        "name": "Any Clam",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 70,
+    "health": 60,
+    "sellPrice": 50,
+    "description": "Creamy New England style. Warm and filling, rich with the flavors of the sea.",
+    "buffs": [
+      {
+        "type": "DivingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80021",
+    "key": "PepperandMushroomFlatbread",
+    "name": "Pepper and mushroom flatbread",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 95,
+    "health": 65,
+    "sellPrice": 64,
+    "description": "A good source of energy.",
+    "buffs": [
+      {
+        "type": "MiningProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80031",
+    "key": "Ratatouille",
+    "name": "Ratatouille",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [],
+    "stamina": 150,
+    "health": 125,
+    "sellPrice": 115,
+    "description": "Layer upon layer of crunchy vegetables.",
+    "buffs": [
+      {
+        "type": "MiningProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80066",
+    "key": "FishSoup",
+    "name": "Fish soup",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 285,
+    "health": 270,
+    "sellPrice": 260,
+    "description": "The broth is fishy with a hint of truffle flavor.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80035",
+    "key": "ScrambledEgg",
+    "name": "Scrambled eggs",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 55,
+    "health": 30,
+    "sellPrice": 60,
+    "description": "A perfect way to start the day.",
+    "buffs": [
+      {
+        "type": "RanchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80067",
+    "key": "Donut",
+    "name": "Donut",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [],
+    "stamina": 255,
+    "health": 185,
+    "sellPrice": 98,
+    "description": "An irresistable ring of sweet, deep-fried dough.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80068",
+    "key": "Lodeh",
+    "name": "Lodeh",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 155,
+    "health": 150,
+    "sellPrice": 76,
+    "description": "A simple vegetable stew in coconut milk. The perfect Fall meal.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80069",
+    "key": "FriedTempeh",
+    "name": "Fried tempeh",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 30,
+    "sellPrice": 65,
+    "description": "Crunchy soybean cake.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80070",
+    "key": "PadThai",
+    "name": "Pad thai",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 195,
+    "health": 175,
+    "sellPrice": 93,
+    "description": "A yummy stir-fried noodle dish.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80061",
+    "key": "RoastedChestnut",
+    "name": "Roasted chestnuts",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [],
+    "stamina": 40,
+    "health": 25,
+    "sellPrice": 23,
+    "description": "A hot, tasty snack.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_42012",
+    "key": "Raisin",
+    "name": "Raisins",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [],
+    "stamina": 45,
+    "health": 35,
+    "sellPrice": 37,
+    "description": "Dehydrated grapes. A good candy substitute.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80087",
+    "key": "HardBoiledEgg",
+    "name": "Hard-boiled egg",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 25,
+    "health": 15,
+    "sellPrice": 25,
+    "description": "A simple boiled egg.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80038",
+    "key": "Onigiri",
+    "name": "Onigiri",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [],
+    "stamina": 140,
+    "health": 110,
+    "sellPrice": 23,
+    "description": "A ball of rice with a mysterious filling.",
+    "buffs": [
+      {
+        "type": "DebuffImmunity",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_80033",
+    "key": "SunnySideUpEgg",
+    "name": "Sunny-side up egg",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 25,
+    "health": 15,
+    "sellPrice": 25,
+    "description": "The original egg dish.",
+    "buffs": [
+      {
+        "type": "RanchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_41030",
+    "key": "Hummus",
+    "name": "Hummus",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [],
+    "stamina": 50,
+    "health": 40,
+    "sellPrice": 155,
+    "description": "A savory dip.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_41031",
+    "key": "Ketchup",
+    "name": "Ketchup",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [],
+    "stamina": 50,
+    "health": 45,
+    "sellPrice": 37,
+    "description": "A tomatoey condiment.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_41034",
+    "key": "PeanutButter",
+    "name": "Peanut butter",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [],
+    "stamina": 30,
+    "health": 30,
+    "sellPrice": 140,
+    "description": "A popular nutty spread.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_42015",
+    "key": "BeetChip",
+    "name": "Beet chips",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 140,
+    "health": 110,
+    "sellPrice": 64,
+    "description": "Perfectly salted beet chips.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_42016",
+    "key": "KaleChip",
+    "name": "Kale chips",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 40,
+    "sellPrice": 53,
+    "description": "Crunchy kale. A good snack between meals.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_42014",
+    "key": "PotatoChip",
+    "name": "Potato chips",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 150,
+    "health": 110,
+    "sellPrice": 75,
+    "description": "Thinly sliced potato. Crunchy.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_42017",
+    "key": "SweetPotatoChip",
+    "name": "Sweet potato chips",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 30,
+    "sellPrice": 53,
+    "description": "Delicious, crunchy chips made out of sweet potato. Naturally sweet.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80062",
+    "key": "LettuceWrap",
+    "name": "Lettuce wrap",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [],
+    "stamina": 180,
+    "health": 150,
+    "sellPrice": 33,
+    "description": "A light meal wrapped in a lettuce leaf.",
+    "buffs": [
+      {
+        "type": "AddDefensePercentage",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_80049",
+    "key": "SpicySauerkraut",
+    "name": "Spicy sauerkraut",
+    "category": "Seasoning Set",
+    "utensil": "Seasoning Set",
+    "utensils": [
+      "Seasoning Set"
+    ],
+    "ingredients": [],
+    "stamina": 170,
+    "health": 120,
+    "sellPrice": 71,
+    "description": "Tangy and spicy fermented cabbage.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🧂"
+  },
+  {
+    "id": "item_41033",
+    "key": "Guacamole",
+    "name": "Guacamole",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [],
+    "stamina": 180,
+    "health": 175,
+    "sellPrice": 102,
+    "description": "A dip made from mashed avocado.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80089",
+    "key": "Jamu",
+    "name": "Jamu",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "id": "any_honey",
+        "name": "Any Honey",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 300,
+    "health": 130,
+    "sellPrice": 90,
+    "description": "A traditional medicinal drink. Smells strong, tastes even stronger.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80080",
+    "key": "EggCustard",
+    "name": "Egg custard",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 115,
+    "health": 60,
+    "sellPrice": 83,
+    "description": "A cute little tart with a sunny yellow filling.",
+    "buffs": [
+      {
+        "type": "RanchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80096",
+    "key": "Klepon",
+    "name": "Klepon",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 95,
+    "health": 60,
+    "sellPrice": 90,
+    "description": "Coconut-coated rice balls with an explosion of sweetness inside. ",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80085",
+    "key": "Cenil",
+    "name": "Cenil",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 95,
+    "health": 65,
+    "sellPrice": 57,
+    "description": "It restores energy. Sweet and chewy.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80052",
+    "key": "SweetPotatoPoutine",
+    "name": "Sweet potato poutine",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_cheese",
+        "name": "Any Cheese",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 90,
+    "health": 60,
+    "sellPrice": 135,
+    "description": "Baked sweet potato covered in cheese.",
+    "buffs": [
+      {
+        "type": "MiningProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80027",
+    "key": "ButterCroissant",
+    "name": "Butter croissant",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 55,
+    "health": 30,
+    "sellPrice": 123,
+    "description": "Soft and incredibly flaky.",
+    "buffs": [
+      {
+        "type": "RanchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80095",
+    "key": "KueKancing",
+    "name": "Kue kancing",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_egg",
+        "name": "Any Egg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 100,
+    "health": 45,
+    "sellPrice": 68,
+    "description": "A crunchy cookie topped with sugar icing. Cute as a button!",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80094",
+    "key": "EsCendol",
+    "name": "Es cendol",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 85,
+    "health": 55,
+    "sellPrice": 90,
+    "description": "Green rice flour jelly swimming in sweet, fresh coconut milk.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80078",
+    "key": "ApplePie",
+    "name": "Apple pie",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_honey",
+        "name": "Any Honey",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 125,
+    "health": 135,
+    "sellPrice": 191,
+    "description": "Sweet, spiced apple filling in a flaky pastry crust.",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80097",
+    "key": "BugJerky",
+    "name": "Bug jerky",
+    "category": "Grill",
+    "utensil": "Grill",
+    "utensils": [
+      "Grill"
+    ],
+    "ingredients": [
+      {
+        "id": "generic_insect",
+        "name": "Generic Insect",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 80,
+    "health": 60,
+    "sellPrice": 13,
+    "description": "Looks weird. Surprisingly delicious.",
+    "buffs": [
+      {
+        "type": "CatchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥩"
+  },
+  {
+    "id": "item_80098",
+    "key": "CatterpilarPeyek",
+    "name": "Caterpillar Peyek",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_catterpilar",
+        "name": "Any Catterpilar",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 120,
+    "health": 80,
+    "sellPrice": 115,
+    "description": "A savory, deep-fried cracker. Crunchy, with a hint of leaves and grasses.",
+    "buffs": [
+      {
+        "type": "CatchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80093",
+    "key": "EsDoger",
+    "name": "Es doger",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 105,
+    "health": 80,
+    "sellPrice": 100,
+    "description": "Pink coconut milk ice layered with all the toppings. Yum!",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80073",
+    "key": "FishSandwich",
+    "name": "Fish sandwich",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fish",
+        "name": "Any Fish",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 295,
+    "health": 275,
+    "sellPrice": 64,
+    "description": "Flaky, tender fish on fresh, white bread.",
+    "buffs": [
+      {
+        "type": "FishingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_80054",
+    "key": "FreshSalad",
+    "name": "Fresh salad",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 45,
+    "health": 35,
+    "sellPrice": 8,
+    "description": "A healthy mix of crunchy veggies and greens.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_80051",
+    "key": "GreenCurry",
+    "name": "Green curry",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 315,
+    "health": 310,
+    "sellPrice": 95,
+    "description": "A flavorful curry.",
+    "buffs": [
+      {
+        "type": "AddDefensePercentage",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80077",
+    "key": "IceCream",
+    "name": "Ice cream",
+    "category": "Blender",
+    "utensil": "Blender",
+    "utensils": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 20,
+    "health": 15,
+    "sellPrice": 38,
+    "description": "A cold, creamy treat for a hot day. Or any day, really.",
+    "buffs": [
+      {
+        "type": "RanchingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥤"
+  },
+  {
+    "id": "item_80092",
+    "key": "KueLapis",
+    "name": "Kue lapis",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 115,
+    "health": 80,
+    "sellPrice": 57,
+    "description": "A cake with many layers. It’s chewy and delicious.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80074",
+    "key": "MincedJackfruitPie",
+    "name": "Minced jackfruit pie",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_butter",
+        "name": "Any Butter",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 75,
+    "health": 50,
+    "sellPrice": 125,
+    "description": "A savory pie with a jackfruit filling. Surprisingly meaty!",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_42018",
+    "key": "MushroomJerky",
+    "name": "Mushroom jerky",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_mushroom",
+        "name": "Any Mushroom",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 35,
+    "health": 35,
+    "sellPrice": 20,
+    "description": "Made out of dehydrated mushroom. Very tough to chew.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80071",
+    "key": "Popiah",
+    "name": "Popiah",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [],
+    "stamina": 255,
+    "health": 235,
+    "sellPrice": 79,
+    "description": "Fresh spring rolls.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_41036",
+    "key": "Puree",
+    "name": "Purée",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_fruit/veg",
+        "name": "Any Fruit/Veg",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 40,
+    "sellPrice": 8,
+    "description": "Creamy.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80063",
+    "key": "RainbowSandwich",
+    "name": "Rainbow sandwich",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_mayonnaise",
+        "name": "Any Mayonnaise",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 170,
+    "health": 125,
+    "sellPrice": 77,
+    "description": "It tastes as good as it looks!",
+    "buffs": [
+      {
+        "type": "FarmingProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_80050",
+    "key": "RedCurry",
+    "name": "Red curry",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 295,
+    "health": 255,
+    "sellPrice": 95,
+    "description": "A spicy curry.",
+    "buffs": [
+      {
+        "type": "AttackBoost",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80036",
+    "key": "RoastedAlmond",
+    "name": "Roasted almonds",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [],
+    "stamina": 30,
+    "health": 25,
+    "sellPrice": 72,
+    "description": "Smells earthy.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80086",
+    "key": "Serabi",
+    "name": "Serabi",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 130,
+    "health": 85,
+    "sellPrice": 110,
+    "description": "A traditional coconut pancake. Smells yummy!",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80099",
+    "key": "SpiderTempura",
+    "name": "Spider tempura",
+    "category": "Frying Pan",
+    "utensil": "Frying Pan",
+    "utensils": [
+      "Frying Pan"
+    ],
+    "ingredients": [
+      {
+        "id": "any_spider",
+        "name": "Any Spider",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      },
+      {
+        "id": "any_cookingoil",
+        "name": "Any CookingOil",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 160,
+    "health": 75,
+    "sellPrice": 105,
+    "description": "Delicious with a side of dipping sauce.",
+    "buffs": [
+      {
+        "type": "GoFast",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_80002",
+    "key": "Tortilla",
+    "name": "Tortilla",
+    "category": "Skillet",
+    "utensil": "Skillet",
+    "utensils": [
+      "Skillet"
+    ],
+    "ingredients": [
+      {
+        "id": "any_flour",
+        "name": "Any Flour",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 25,
+    "health": 5,
+    "sellPrice": 33,
+    "description": "A useful cooking ingredient. Can be made from either corn or wheat.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍳"
+  },
+  {
+    "id": "item_42013",
+    "key": "VegetableJerky",
+    "name": "Vegetable jerky",
+    "category": "Oven",
+    "utensil": "Oven",
+    "utensils": [
+      "Oven"
+    ],
+    "ingredients": [
+      {
+        "id": "any_vegetable",
+        "name": "Any Vegetable",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 40,
+    "health": 35,
+    "sellPrice": 8,
+    "description": "Made out of dehydrated vegetables. Very tough to chew.",
+    "buffs": [
+      {
+        "type": "AddDefenseFlat",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥧"
+  },
+  {
+    "id": "item_80081",
+    "key": "WholeCoconutDrink",
+    "name": "Whole coconut drink",
+    "category": "Chef Knife",
+    "utensil": "Chef Knife",
+    "utensils": [
+      "Chef Knife"
+    ],
+    "ingredients": [
+      {
+        "id": "any_coconut",
+        "name": "Any Coconut",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 20,
+    "health": 30,
+    "sellPrice": 23,
+    "description": "It comes naturally prepackaged for your enjoyment.",
+    "buffs": [
+      {
+        "type": "GatheringProficiency",
+        "level": 3,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🔪"
+  },
+  {
+    "id": "item_41016",
+    "key": "Yogurt",
+    "name": "Yogurt",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [
+      {
+        "id": "any_milk",
+        "name": "Any Milk",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 20,
+    "health": 20,
+    "sellPrice": 240,
+    "description": "Plain fermented milk.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80100",
+    "key": "HardBoiledDuckEgg",
+    "name": "Hard-boiled duck egg",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 30,
+    "health": 20,
+    "sellPrice": 50,
+    "description": "A simple boiled egg.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_80101",
+    "key": "HardBoiledQuailEgg",
+    "name": "Hard-boiled quail egg",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [],
+    "stamina": 35,
+    "health": 30,
+    "sellPrice": 123,
+    "description": "A simple boiled egg.",
+    "buffs": [
+      {
+        "type": "ExtraStamina",
+        "level": 1,
+        "duration": 120
+      }
+    ],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  },
+  {
+    "id": "item_42009",
+    "key": "Wakame",
+    "name": "Wakame",
+    "category": "Ceramic Bowl",
+    "utensil": "Ceramic Bowl",
+    "utensils": [
+      "Ceramic Bowl"
+    ],
+    "ingredients": [],
+    "stamina": 10,
+    "health": 10,
+    "sellPrice": 2,
+    "description": "It has a faintly sweet scent and a distinctive texture. Best enjoyed cold.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🥣"
+  },
+  {
+    "id": "item_80088",
+    "key": "StoneSoup",
+    "name": "Stone soup",
+    "category": "Pot",
+    "utensil": "Pot",
+    "utensils": [
+      "Pot"
+    ],
+    "ingredients": [
+      {
+        "id": "any_edible",
+        "name": "Any Edible",
+        "amount": 1,
+        "isGeneric": true,
+        "iconEmoji": "🥗"
+      }
+    ],
+    "stamina": 30,
+    "health": 20,
+    "sellPrice": 5,
+    "description": "Doesn’t look edible. Consume at your own risk.",
+    "buffs": [],
+    "unlock": {
+      "source": "Learning & Kitchen",
+      "description": "Unlocked by cooking experiment or TV / Letter"
+    },
+    "iconEmoji": "🍲"
+  }
+]

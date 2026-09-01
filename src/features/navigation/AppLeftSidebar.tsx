@@ -19,7 +19,8 @@ import {
   Menu,
   Users,
   Hammer,
-  Save
+  Save,
+  Radio
 } from 'lucide-react';
 import superCoralImg from '../../assets/icons/Super_Coral.png';
 import { SaveManagerModal } from '../settings/SaveManagerModal';
@@ -67,6 +68,7 @@ export const AppLeftSidebar: React.FC = () => {
     { id: 'crafting', label: t('nav_crafting_building'), icon: Hammer },
     { id: 'calendar', label: t('nav_calendar'), icon: Calendar },
     { id: 'map', label: t('nav_map'), icon: MapPin },
+    { id: 'live-map', label: t('nav_live_map'), icon: Radio },
     { id: 'bundles', label: t('nav_altars'), icon: Sparkles },
     { id: 'stats', label: t('nav_mastery'), icon: Award },
     { id: 'trivia', label: t('nav_trivia'), icon: Gamepad2 },

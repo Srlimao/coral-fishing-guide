@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { useLanguage } from '../../i18n/LanguageContext';
-import { CraftingRecipe, BuildingInfo, ToolInfo } from './types';
+import { CraftingRecipe, BuildingInfo, ToolInfo, FoodRecipe } from './types';
 import {
   CatalogDomain,
   CRAFTING_CATEGORIES,
@@ -8,6 +8,7 @@ import {
   TOOL_CATEGORIES,
   LAB_CATEGORIES,
   OCEAN_CATEGORIES,
+  FOOD_CATEGORIES,
   UNLOCK_SOURCES
 } from './wikiConstants';
 import { WikiHeaderNav } from './WikiHeaderNav';
@@ -17,9 +18,11 @@ import { BuildingCatalogTab } from './BuildingCatalogTab';
 import { ToolsCatalogTab } from './ToolsCatalogTab';
 import { LabCatalogTab } from './LabCatalogTab';
 import { OceanCatalogTab } from './OceanCatalogTab';
+import { FoodCatalogTab } from './FoodCatalogTab';
 import { CraftingDetailModal } from './CraftingDetailModal';
 import { BuildingDetailModal } from './BuildingDetailModal';
 import { ToolDetailModal } from './ToolDetailModal';
+import { FoodDetailModal } from './FoodDetailModal';
 import { PlannerDrawer } from './PlannerDrawer';
 import { useWikiPlanner } from './useWikiPlanner';
 import { useWikiFilteredData } from './useWikiFilteredData';
@@ -40,6 +43,7 @@ export const CraftBuildingWikiView: React.FC = () => {
   const [selectedBuildingTierIndex, setSelectedBuildingTierIndex] = useState(0);
   const [selectedTool, setSelectedTool] = useState<ToolInfo | null>(null);
   const [selectedToolTierIndex, setSelectedToolTierIndex] = useState(0);
+  const [selectedFood, setSelectedFood] = useState<FoodRecipe | null>(null);
   const [isPlannerOpen, setIsPlannerOpen] = useState(false);
 
   // Planner Hook
@@ -50,6 +54,7 @@ export const CraftBuildingWikiView: React.FC = () => {
     addToolItem,
     addLabItem,
     addOceanItem,
+    addFoodItem,
     updateQuantity,
     removeItem,
     toggleComplete,
@@ -82,6 +87,10 @@ export const CraftBuildingWikiView: React.FC = () => {
     return new Set(plannerItems.filter(i => i.type === 'ocean').map(i => `${i.targetId}_${i.tierIndex ?? 0}`));
   }, [plannerItems]);
 
+  const plannedFoodIds = useMemo(() => {
+    return new Set(plannerItems.filter(i => i.type === 'food').map(i => i.targetId));
+  }, [plannerItems]);
+
   const handleSwitchMode = (mode: CatalogDomain) => {
     setActiveCatalogMode(mode);
     setSelectedCategory('All');
@@ -92,7 +101,8 @@ export const CraftBuildingWikiView: React.FC = () => {
     filteredBuildings,
     filteredTools,
     filteredLabResearch,
-    filteredOceanTech
+    filteredOceanTech,
+    filteredFoodRecipes
   } = useWikiFilteredData({
     activeMode: activeCatalogMode,
     searchQuery,
@@ -109,6 +119,7 @@ export const CraftBuildingWikiView: React.FC = () => {
     switch (activeCatalogMode) {
       case 'crafting': return CRAFTING_CATEGORIES;
       case 'buildings': return BUILDING_CATEGORIES;
+      case 'food': return FOOD_CATEGORIES;
       case 'tools': return TOOL_CATEGORIES;
       case 'lab': return LAB_CATEGORIES;
       case 'ocean': return OCEAN_CATEGORIES;
@@ -117,7 +128,7 @@ export const CraftBuildingWikiView: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      {/* Hero Header & 5-Domain Mode Switcher */}
+      {/* Hero Header & 6-Domain Mode Switcher */}
       <WikiHeaderNav activeMode={activeCatalogMode} onSwitchMode={handleSwitchMode} />
 
       {/* Filter & Search Toolbar */}
@@ -157,6 +168,15 @@ export const CraftBuildingWikiView: React.FC = () => {
             addBuildingItem(b.id, tierIdx, tier.name, tier.goldCost, tier.materials, 1)
           }
           plannedBuildingKeys={plannedBuildingKeys}
+        />
+      )}
+
+      {activeCatalogMode === 'food' && (
+        <FoodCatalogTab
+          recipes={filteredFoodRecipes}
+          onSelectRecipe={setSelectedFood}
+          onAddToPlanner={f => addFoodItem(f.id, f.name, f.ingredients, 1)}
+          plannedFoodIds={plannedFoodIds}
         />
       )}
 
@@ -218,6 +238,13 @@ export const CraftBuildingWikiView: React.FC = () => {
         }
       />
 
+      <FoodDetailModal
+        recipe={selectedFood}
+        onClose={() => setSelectedFood(null)}
+        onAddToPlanner={(f, qty) => addFoodItem(f.id, f.name, f.ingredients, qty)}
+        isPlanned={selectedFood ? plannedFoodIds.has(selectedFood.id) : false}
+      />
+
       <ToolDetailModal
         tool={selectedTool}
         initialTierIndex={selectedToolTierIndex}
@@ -244,5 +271,6 @@ export const CraftBuildingWikiView: React.FC = () => {
     </div>
   );
 };
+
 
 

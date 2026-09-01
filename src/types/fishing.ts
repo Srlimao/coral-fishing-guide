@@ -174,4 +174,4 @@ export interface ExclusivityInfo {
   priorityScore: number;
 }
 
-export type NavigationTab = 'catalog' | 'calendar' | 'map' | 'bundles' | 'crafting' | 'stats' | 'backoffice' | 'trivia' | 'save-editor';
+export type NavigationTab = 'catalog' | 'calendar' | 'map' | 'live-map' | 'bundles' | 'crafting' | 'stats' | 'backoffice' | 'trivia' | 'save-editor';

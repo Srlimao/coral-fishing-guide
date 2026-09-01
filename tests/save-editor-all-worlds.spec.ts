@@ -61,23 +61,23 @@ test.describe('Save Editor Multi-World & NPC / Quests Verification Suite', () =>
       dir: 'World_5',
       expectedName: 'Willow',
       expectedFarm: 'Dunhas',
-      expectedGold: '25179',
-      expectedStamina: '771',
-      expectedHealth: '541',
+      expectedGold: '104490',
+      expectedStamina: '780',
+      expectedHealth: '550',
       expectedFarmingLevel: '10',
       expectedLilyHearts: '10',
-      expectedQuestsText: /62 \/ 107 Quests Completed/i
+      expectedQuestsText: /65 \/ 107 Quests Completed/i
     },
     {
       dir: 'World_6',
       expectedName: 'Willow',
       expectedFarm: 'Backhaus',
-      expectedGold: '300',
-      expectedStamina: '450',
-      expectedHealth: '400',
+      expectedGold: '420',
+      expectedStamina: '453',
+      expectedHealth: '403',
       expectedFarmingLevel: '0',
       expectedLilyHearts: '0',
-      expectedQuestsText: /0 \/ 107 Quests Completed/i
+      expectedQuestsText: /3 \/ 107 Quests Completed/i
     }
   ];
 

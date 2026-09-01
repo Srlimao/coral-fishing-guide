@@ -4,6 +4,7 @@ import { BUILDING_CATALOGUE } from './buildingData';
 import { TOOLS_CATALOGUE } from './toolsData';
 import { LAB_RESEARCH_CATALOGUE } from './labResearchData';
 import { OCEAN_TECH_CATALOGUE } from './oceanTechData';
+import { FOOD_RECIPES } from './foodRecipesData';
 import { CatalogDomain } from './wikiConstants';
 
 interface UseWikiFilteredDataParams {
@@ -152,11 +153,43 @@ export function useWikiFilteredData({
     });
   }, [selectedCategory, selectedUnlockSource, q, sortBy, getItemName]);
 
+  const filteredFoodRecipes = useMemo(() => {
+    return FOOD_RECIPES.filter(recipe => {
+      if (selectedCategory !== 'All' && recipe.utensil !== selectedCategory && recipe.category !== selectedCategory) {
+        return false;
+      }
+      if (selectedUnlockSource !== 'All' && recipe.unlock.source !== selectedUnlockSource) {
+        return false;
+      }
+      if (q) {
+        const locName = getItemName(recipe.name, recipe.name).toLowerCase();
+        const matchesName = recipe.name.toLowerCase().includes(q) || locName.includes(q);
+        const matchesUtensil = recipe.utensil.toLowerCase().includes(q) || getCategoryName(recipe.utensil).toLowerCase().includes(q);
+        const matchesDesc = recipe.description.toLowerCase().includes(q);
+        const matchesUnlock = recipe.unlock.description.toLowerCase().includes(q);
+        const matchesMat = recipe.ingredients.some(
+          m => m.name.toLowerCase().includes(q) || getItemName(m.name, m.name).toLowerCase().includes(q)
+        );
+        const matchesBuffs = recipe.buffs.some(b => b.type.toLowerCase().includes(q));
+        if (!matchesName && !matchesUtensil && !matchesDesc && !matchesUnlock && !matchesMat && !matchesBuffs) {
+          return false;
+        }
+      }
+      return true;
+    }).sort((a, b) => {
+      if (sortBy === 'name') return getItemName(a.name, a.name).localeCompare(getItemName(b.name, b.name));
+      if (sortBy === 'cost') return (b.sellPrice || 0) - (a.sellPrice || 0);
+      return (b.stamina || 0) - (a.stamina || 0);
+    });
+  }, [selectedCategory, selectedUnlockSource, q, sortBy, getItemName, getCategoryName]);
+
   return {
     filteredRecipes,
     filteredBuildings,
     filteredTools,
     filteredLabResearch,
-    filteredOceanTech
+    filteredOceanTech,
+    filteredFoodRecipes
   };
 }
+

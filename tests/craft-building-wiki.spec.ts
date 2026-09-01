@@ -192,5 +192,46 @@ test.describe('Craft & Building Wiki Feature Suite', () => {
     await planBtn.click();
     await expect(wandCard.getByRole('button', { name: /Planned/i })).toBeVisible();
   });
+
+  test('should switch to Food Recipes tab, filter by cooking utensil, and add to planner', async ({ page }) => {
+    await navigateToWiki(page);
+
+    // Switch to Food tab
+    await page.locator('[data-wiki-tab="food"]').click();
+
+    // Verify Food tab elements exist
+    await expect(page.getByText(/Food Recipes/i).first()).toBeVisible();
+
+    // Filter by Chef Knife utensil category
+    await page.getByRole('button', { name: 'Chef Knife' }).click();
+
+    // Verify Chef knife recipe exists (e.g. Sashimi or Sushi)
+    const sashimiCard = page.locator('[data-food-id="item_80009"]');
+    await expect(sashimiCard).toBeVisible();
+    await expect(sashimiCard.getByText('Sashimi')).toBeVisible();
+
+    // Click on Sashimi card to open modal
+    await sashimiCard.click();
+
+    // Modal should be visible
+    const modal = page.locator('div.fixed.inset-0.z-50');
+    await expect(modal.getByRole('heading', { level: 2, name: 'Sashimi' })).toBeVisible();
+    await expect(modal.getByText(/Stamina Restored/i)).toBeVisible();
+    await expect(modal.getByText(/Required Cooking Ingredients/i)).toBeVisible();
+
+    // Add to planner via modal
+    await modal.getByRole('button', { name: /Add.*to Plan/i }).click();
+
+    // Verify planned state on card
+    await expect(sashimiCard.getByRole('button', { name: /Planned/i })).toBeVisible();
+
+    // Filter by Blender utensil category
+    await page.getByRole('button', { name: 'Blender' }).click();
+    const smoothieCard = page.locator('[data-food-id="item_80045"]');
+    await expect(smoothieCard).toBeVisible();
+    await expect(smoothieCard.getByText(/Smoothie/i)).toBeVisible();
+    await expect(sashimiCard).not.toBeVisible();
+  });
 });
+
 

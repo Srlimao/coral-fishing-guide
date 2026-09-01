@@ -23,6 +23,7 @@ export interface TranslationDictionary {
   nav_journal: string;
   nav_calendar: string;
   nav_map: string;
+  nav_live_map?: string;
   nav_altars: string;
   nav_mastery: string;
   nav_pins: string;
@@ -163,6 +164,7 @@ export interface TranslationDictionary {
   wiki_subtitle: string;
   wiki_tab_crafting: string;
   wiki_tab_buildings: string;
+  wiki_tab_food: string;
   wiki_tab_tools: string;
   wiki_tab_lab: string;
   wiki_tab_ocean: string;
