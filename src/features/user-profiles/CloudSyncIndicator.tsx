@@ -21,8 +21,8 @@ export const CloudSyncIndicator: React.FC<CloudSyncIndicatorProps> = ({
           iconClass: 'text-emerald-400',
           dotClass: 'bg-emerald-500 shadow-emerald-500/50',
           badgeClass: 'border-emerald-500/30 bg-emerald-950/40 text-emerald-300',
-          label: 'GCP Synced',
-          tooltip: 'All progress saved to db.dunhas.com'
+          label: 'Cloud Synced',
+          tooltip: 'All progress saved to Cloudflare D1'
         };
       case 'syncing':
         return {
@@ -31,7 +31,7 @@ export const CloudSyncIndicator: React.FC<CloudSyncIndicatorProps> = ({
           dotClass: 'bg-sky-500 animate-pulse shadow-sky-500/50',
           badgeClass: 'border-sky-500/30 bg-sky-950/40 text-sky-300',
           label: 'Syncing...',
-          tooltip: 'Saving to GCP DB server...'
+          tooltip: 'Saving to Cloudflare D1...'
         };
       case 'error':
         return {

@@ -5,7 +5,7 @@ import { liveBridgePlugin } from './src/server/liveBridgePlugin';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/coral-fishing-guide/',
+  base: '/',
   plugins: [
     react(),
     tailwindcss(),

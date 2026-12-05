@@ -7,8 +7,8 @@ export const LOCAL_STORAGE_KEY_ACTIVE_PROFILE_ID = 'coral_fish_active_profile_id
 export const LOCAL_STORAGE_KEY_GCP_DB_CONFIG = 'coral_fish_gcp_db_config_v1';
 
 export const DEFAULT_GCP_DB_CONFIG: GcpDbConfig = {
-  baseUrl: 'https://db.dunhas.com/api',
-  apiKey: '1b4a19fdc1eda3f481543b0f25b01ab428e0f6467ad7c9c1',
+  baseUrl: '/api/profiles',
+  apiKey: '',
   collection: 'coral_fish_users'
 };
 

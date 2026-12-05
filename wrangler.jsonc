@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "coral-fish-guide",
+  "compatibility_date": "2026-04-01",
+  "pages_build_output_dir": "dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "general-db",
+      "database_id": "e5a10825-7799-438a-926d-1b296afcccdd"
+    }
+  ]
+}

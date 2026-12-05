@@ -145,7 +145,7 @@ export const SaveManagerModal: React.FC<{ onClose: () => void }> = ({ onClose })
             <div className="flex items-center justify-between text-[11px] text-neutral-400 pt-1 border-t border-white/5">
               <span>Cloud Status: <strong className="text-white capitalize">{cloudSyncStatus}</strong></span>
               <span className="flex items-center gap-1 text-cyan-300">
-                <Cloud className="w-3 h-3" /> db.dunhas.com
+                <Cloud className="w-3 h-3" /> coralfish.dunhas.com (Cloudflare D1)
               </span>
             </div>
           </div>

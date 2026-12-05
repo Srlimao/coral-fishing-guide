@@ -2,8 +2,8 @@ import { UserProfile } from '../user-profiles/types';
 
 export interface CloudAccountDoc {
   username: string;
-  passwordHash: string; // SHA-256 hex string
-  salt: string;
+  passwordHash?: string; // Server-side only; omitted by API responses
+  salt?: string;
   createdAt: number;
   updatedAt: number;
   profiles: UserProfile[];
@@ -25,4 +25,5 @@ export interface AuthResult {
   ok: boolean;
   error?: string;
   account?: CloudAccountDoc;
+  token?: string;
 }

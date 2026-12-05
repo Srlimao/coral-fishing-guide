@@ -3,10 +3,9 @@ import { DEFAULT_GCP_DB_CONFIG } from './defaultProfiles';
 
 const TIMEOUT_MS = 8000;
 
-const createFetchOptions = (apiKey: string, method: string = 'GET', body?: any): RequestInit => {
+const createFetchOptions = (_apiKey: string, method: string = 'GET', body?: any): RequestInit => {
   const headers: Record<string, string> = {
-    'x-api-key': apiKey,
-    'Accept': 'application/json'
+    Accept: 'application/json',
   };
 
   if (body) {
@@ -16,7 +15,7 @@ const createFetchOptions = (apiKey: string, method: string = 'GET', body?: any):
   return {
     method,
     headers,
-    body: body ? JSON.stringify(body) : undefined
+    body: body ? JSON.stringify(body) : undefined,
   };
 };
 
@@ -25,20 +24,18 @@ const fetchWithTimeout = async (url: string, options: RequestInit): Promise<Resp
   const timeoutId = setTimeout(() => controller.abort(), TIMEOUT_MS);
 
   try {
-    const response = await fetch(url, { ...options, signal: controller.signal });
-    return response;
+    return await fetch(url, { ...options, signal: controller.signal });
   } finally {
     clearTimeout(timeoutId);
   }
 };
 
 export const checkDbHealth = async (
-  config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
+  _config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
 ): Promise<{ ok: boolean; latencyMs: number; status?: string; error?: string }> => {
   const start = performance.now();
   try {
-    const healthUrl = config.baseUrl.replace(/\/api\/?$/, '') + '/health';
-    const res = await fetchWithTimeout(healthUrl, { method: 'GET' });
+    const res = await fetchWithTimeout('/api/health', { method: 'GET' });
     const latencyMs = Math.round(performance.now() - start);
 
     if (res.ok) {
@@ -57,14 +54,15 @@ export const uploadProfileToCloud = async (
   config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
 ): Promise<{ ok: boolean; error?: string }> => {
   try {
-    const url = `${config.baseUrl}/${config.collection}/${profile.id}`;
+    const base = (config.baseUrl || '/api/profiles').replace(/\/$/, '');
+    const url = `${base}/${encodeURIComponent(profile.id)}`;
     const payload = {
       ...profile,
       updatedAt: Date.now(),
-      lastCloudSync: Date.now()
+      lastCloudSync: Date.now(),
     };
 
-    const res = await fetchWithTimeout(url, createFetchOptions(config.apiKey, 'POST', payload));
+    const res = await fetchWithTimeout(url, createFetchOptions(config.apiKey, 'PUT', payload));
     if (!res.ok) {
       const errorText = await res.text().catch(() => '');
       return { ok: false, error: `Upload failed (HTTP ${res.status}): ${errorText}` };
@@ -80,7 +78,8 @@ export const fetchProfileFromCloud = async (
   config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
 ): Promise<{ ok: boolean; profile?: UserProfile; error?: string }> => {
   try {
-    const url = `${config.baseUrl}/${config.collection}/${profileId}`;
+    const base = (config.baseUrl || '/api/profiles').replace(/\/$/, '');
+    const url = `${base}/${encodeURIComponent(profileId)}`;
     const res = await fetchWithTimeout(url, createFetchOptions(config.apiKey, 'GET'));
 
     if (!res.ok) {
@@ -101,7 +100,8 @@ export const fetchCloudProfilesList = async (
   config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
 ): Promise<{ ok: boolean; profiles: UserProfile[]; error?: string }> => {
   try {
-    const url = `${config.baseUrl}/${config.collection}?limit=50&offset=0`;
+    const base = (config.baseUrl || '/api/profiles').replace(/\/$/, '');
+    const url = `${base}?limit=50&offset=0`;
     const res = await fetchWithTimeout(url, createFetchOptions(config.apiKey, 'GET'));
 
     if (!res.ok) {
@@ -109,7 +109,7 @@ export const fetchCloudProfilesList = async (
     }
 
     const data: CloudDbListResponse<UserProfile> = await res.json();
-    const profiles = (data.results || []).map(r => r.data).filter(p => !!p && !!p.id && !!p.name);
+    const profiles = (data.results || []).map((r) => r.data).filter((p) => !!p && !!p.id && !!p.name);
     return { ok: true, profiles };
   } catch (err: any) {
     return { ok: false, profiles: [], error: err.message || 'Network error during cloud profiles list' };
@@ -121,7 +121,8 @@ export const deleteProfileFromCloud = async (
   config: GcpDbConfig = DEFAULT_GCP_DB_CONFIG
 ): Promise<{ ok: boolean; error?: string }> => {
   try {
-    const url = `${config.baseUrl}/${config.collection}/${profileId}`;
+    const base = (config.baseUrl || '/api/profiles').replace(/\/$/, '');
+    const url = `${base}/${encodeURIComponent(profileId)}`;
     const res = await fetchWithTimeout(url, createFetchOptions(config.apiKey, 'DELETE'));
 
     if (!res.ok) {

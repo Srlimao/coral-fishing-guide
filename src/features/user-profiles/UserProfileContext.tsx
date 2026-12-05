@@ -89,7 +89,19 @@ export const UserProfileProvider: React.FC<{ children: React.ReactNode }> = ({ c
   const [dbConfig, setDbConfigState] = useState<GcpDbConfig>(() => {
     try {
       const saved = localStorage.getItem(LOCAL_STORAGE_KEY_GCP_DB_CONFIG);
-      return saved ? { ...DEFAULT_GCP_DB_CONFIG, ...JSON.parse(saved) } : DEFAULT_GCP_DB_CONFIG;
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (
+          typeof parsed?.baseUrl === 'string' &&
+          !parsed.baseUrl.includes('db.dunhas.com') &&
+          !parsed.baseUrl.includes('auth.dunhas.com') &&
+          !parsed.apiKey
+        ) {
+          return { ...DEFAULT_GCP_DB_CONFIG, ...parsed };
+        }
+        localStorage.setItem(LOCAL_STORAGE_KEY_GCP_DB_CONFIG, JSON.stringify(DEFAULT_GCP_DB_CONFIG));
+      }
+      return DEFAULT_GCP_DB_CONFIG;
     } catch {
       return DEFAULT_GCP_DB_CONFIG;
     }

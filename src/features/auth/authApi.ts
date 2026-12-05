@@ -1,24 +1,8 @@
 import { CloudAccountDoc, AuthResult, AuthCredentials } from './authTypes';
-import { hashPassword, generateSalt, normalizeUsername } from './authCrypto';
+import { normalizeUsername } from './authCrypto';
 import { UserProfile } from '../user-profiles/types';
-import { DEFAULT_GCP_DB_CONFIG } from '../user-profiles/defaultProfiles';
 
-const COLLECTION = 'coral_fish_accounts';
 const TIMEOUT_MS = 8000;
-
-const createFetchOptions = (method: string = 'GET', body?: any): RequestInit => {
-  const headers: Record<string, string> = {
-    'x-api-key': DEFAULT_GCP_DB_CONFIG.apiKey,
-    'Accept': 'application/json'
-  };
-  if (body) headers['Content-Type'] = 'application/json';
-
-  return {
-    method,
-    headers,
-    body: body ? JSON.stringify(body) : undefined
-  };
-};
 
 const fetchWithTimeout = async (url: string, options: RequestInit): Promise<Response> => {
   const controller = new AbortController();
@@ -27,21 +11,6 @@ const fetchWithTimeout = async (url: string, options: RequestInit): Promise<Resp
     return await fetch(url, { ...options, signal: controller.signal });
   } finally {
     clearTimeout(timeoutId);
-  }
-};
-
-const getAccountDocUrl = (username: string): string => {
-  const clean = normalizeUsername(username);
-  return `${DEFAULT_GCP_DB_CONFIG.baseUrl}/${COLLECTION}/account_${clean}`;
-};
-
-export const checkAccountExists = async (username: string): Promise<boolean> => {
-  try {
-    const url = getAccountDocUrl(username);
-    const res = await fetchWithTimeout(url, createFetchOptions('GET'));
-    return res.ok;
-  } catch {
-    return false;
   }
 };
 
@@ -59,32 +28,25 @@ export const registerAccount = async (
   }
 
   try {
-    const exists = await checkAccountExists(cleanUsername);
-    if (exists) {
-      return { ok: false, error: 'Username is already taken. Please choose another or log in.' };
+    const res = await fetchWithTimeout('/api/accounts/register', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        username: cleanUsername,
+        password: creds.password,
+        profiles: initialProfiles,
+        activeProfileId,
+      }),
+    });
+
+    const data = await res.json().catch(() => null);
+    if (res.ok && data?.ok && data.account) {
+      return { ok: true, account: data.account, token: data.token };
     }
-
-    const salt = generateSalt();
-    const passwordHash = await hashPassword(creds.password, salt);
-    const now = Date.now();
-
-    const accountDoc: CloudAccountDoc = {
-      username: cleanUsername,
-      passwordHash,
-      salt,
-      createdAt: now,
-      updatedAt: now,
-      profiles: initialProfiles,
-      activeProfileId
-    };
-
-    const url = getAccountDocUrl(cleanUsername);
-    const res = await fetchWithTimeout(url, createFetchOptions('POST', accountDoc));
-
-    if (res.ok) {
-      return { ok: true, account: accountDoc };
-    }
-    return { ok: false, error: `Registration failed (HTTP ${res.status})` };
+    return { ok: false, error: data?.error || `Registration failed (HTTP ${res.status})` };
   } catch (err: any) {
     return { ok: false, error: err.message || 'Network error during registration' };
   }
@@ -97,26 +59,23 @@ export const loginAccount = async (creds: AuthCredentials): Promise<AuthResult> 
   }
 
   try {
-    const url = getAccountDocUrl(cleanUsername);
-    const res = await fetchWithTimeout(url, createFetchOptions('GET'));
+    const res = await fetchWithTimeout('/api/accounts/login', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        username: cleanUsername,
+        password: creds.password,
+      }),
+    });
 
-    if (!res.ok) {
-      return { ok: false, error: 'Account not found. Please check your username or register.' };
+    const data = await res.json().catch(() => null);
+    if (res.ok && data?.ok && data.account) {
+      return { ok: true, account: data.account, token: data.token };
     }
-
-    const doc = await res.json();
-    const accountDoc: CloudAccountDoc = doc.data;
-
-    if (!accountDoc || !accountDoc.passwordHash || !accountDoc.salt) {
-      return { ok: false, error: 'Corrupted account data on server' };
-    }
-
-    const computedHash = await hashPassword(creds.password, accountDoc.salt);
-    if (computedHash !== accountDoc.passwordHash) {
-      return { ok: false, error: 'Incorrect password. Please try again.' };
-    }
-
-    return { ok: true, account: accountDoc };
+    return { ok: false, error: data?.error || `Login failed (HTTP ${res.status})` };
   } catch (err: any) {
     return { ok: false, error: err.message || 'Network error during login' };
   }
@@ -125,19 +84,24 @@ export const loginAccount = async (creds: AuthCredentials): Promise<AuthResult> 
 export const saveAccountCloudProfiles = async (
   account: CloudAccountDoc,
   profiles: UserProfile[],
-  activeProfileId: string
+  activeProfileId: string,
+  token: string = ''
 ): Promise<boolean> => {
+  if (!token) return false;
   try {
-    const now = Date.now();
-    const updatedDoc: CloudAccountDoc = {
-      ...account,
-      updatedAt: now,
-      profiles,
-      activeProfileId
-    };
-
-    const url = getAccountDocUrl(account.username);
-    const res = await fetchWithTimeout(url, createFetchOptions('POST', updatedDoc));
+    const res = await fetchWithTimeout('/api/accounts/profiles', {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        Authorization: `Bearer ${token}`,
+      },
+      body: JSON.stringify({
+        username: account.username,
+        profiles,
+        activeProfileId,
+      }),
+    });
     return res.ok;
   } catch {
     return false;

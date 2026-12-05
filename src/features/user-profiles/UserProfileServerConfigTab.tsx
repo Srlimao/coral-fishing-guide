@@ -13,7 +13,7 @@ export const UserProfileServerConfigTab: React.FC<UserProfileServerConfigTabProp
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
     setDbConfig({
-      baseUrl: editBaseUrl.trim() || 'https://db.dunhas.com/api',
+      baseUrl: editBaseUrl.trim() || '/api/profiles',
       apiKey: editApiKey.trim(),
       collection: 'coral_fish_users'
     });
@@ -22,7 +22,7 @@ export const UserProfileServerConfigTab: React.FC<UserProfileServerConfigTabProp
 
   return (
     <form onSubmit={handleSave} className="space-y-3 p-4 rounded-2xl bg-black/20 border border-white/10">
-      <h4 className="font-bold text-white text-xs">GCP Document DB Connection</h4>
+      <h4 className="font-bold text-white text-xs">Cloudflare D1 Connection</h4>
       <div>
         <label className="text-[11px] text-neutral-400 block mb-1">API Base URL</label>
         <input
@@ -33,7 +33,7 @@ export const UserProfileServerConfigTab: React.FC<UserProfileServerConfigTabProp
         />
       </div>
       <div>
-        <label className="text-[11px] text-neutral-400 block mb-1">API Key Header (x-api-key)</label>
+        <label className="text-[11px] text-neutral-400 block mb-1">Optional Override Key (managed via Cloudflare D1)</label>
         <input
           type="password"
           value={editApiKey}

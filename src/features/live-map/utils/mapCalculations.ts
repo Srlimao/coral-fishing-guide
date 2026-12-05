@@ -24,7 +24,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 52000,
     worldY: 34000,
     rotationYaw: 180,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipWalter.png',
+    portraitUrl: '/trivia/townies/T_RelationshipWalter.png',
     currentZone: 'Town Center',
     activity: 'Strolling near fountain'
   },
@@ -35,7 +35,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 68000,
     worldY: 65000,
     rotationYaw: 90,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipScott.png',
+    portraitUrl: '/trivia/townies/T_RelationshipScott.png',
     currentZone: 'Museum',
     activity: 'Curating artifacts'
   },
@@ -46,7 +46,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 62000,
     worldY: 38000,
     rotationYaw: 220,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipMillie.png',
+    portraitUrl: '/trivia/townies/T_RelationshipMillie.png',
     currentZone: 'Library',
     activity: 'Reading archives'
   },
@@ -57,7 +57,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 42000,
     worldY: 28000,
     rotationYaw: 45,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipNoah.png',
+    portraitUrl: '/trivia/townies/T_RelationshipNoah.png',
     currentZone: 'Fishensips Tavern',
     activity: 'Serving drinks'
   },
@@ -68,7 +68,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 30000,
     worldY: 42000,
     rotationYaw: 110,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipLily.png',
+    portraitUrl: '/trivia/townies/T_RelationshipLily.png',
     currentZone: 'Lake Temple Woods',
     activity: 'Observing nature'
   },
@@ -79,7 +79,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: -45000,
     worldY: 22000,
     rotationYaw: 300,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipSurya.png',
+    portraitUrl: '/trivia/townies/T_RelationshipSurya.png',
     currentZone: 'Laboratory',
     activity: 'Marine biology research'
   },
@@ -90,7 +90,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 48000,
     worldY: 31000,
     rotationYaw: 140,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipMaharajaPutPut.png',
+    portraitUrl: '/trivia/townies/T_RelationshipMaharajaPutPut.png',
     currentZone: 'Coffee Cart',
     activity: 'Brewing premium coffee'
   },
@@ -101,7 +101,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: -60000,
     worldY: 55000,
     rotationYaw: 270,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipNina.png',
+    portraitUrl: '/trivia/townies/T_RelationshipNina.png',
     currentZone: 'Beach Villa',
     activity: 'Relaxing by the shore'
   },
@@ -112,7 +112,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 38000,
     worldY: 15000,
     rotationYaw: 85,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipPablo.png',
+    portraitUrl: '/trivia/townies/T_RelationshipPablo.png',
     currentZone: 'Blacksmith Shop',
     activity: 'Forging tool upgrades'
   },
@@ -123,7 +123,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 36000,
     worldY: 13000,
     rotationYaw: 190,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipRafael.png',
+    portraitUrl: '/trivia/townies/T_RelationshipRafael.png',
     currentZone: 'Blacksmith Yard',
     activity: 'Smelting copper & iron ore'
   },
@@ -134,7 +134,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: -80000,
     worldY: 18000,
     rotationYaw: 15,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipZarah.png',
+    portraitUrl: '/trivia/townies/T_RelationshipZarah.png',
     currentZone: 'Ocean Docks Houseboat',
     activity: 'Advising on sea treasures'
   },
@@ -145,7 +145,7 @@ export const DEFAULT_TOWNIE_LOCATIONS: LiveMapEntity[] = [
     worldX: 49000,
     worldY: 37000,
     rotationYaw: 160,
-    portraitUrl: '/coral-fishing-guide/trivia/townies/T_RelationshipEva.png',
+    portraitUrl: '/trivia/townies/T_RelationshipEva.png',
     currentZone: "Sam's General Store",
     activity: 'Baking fresh goods'
   }

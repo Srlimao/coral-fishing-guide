@@ -80,7 +80,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setAccount(acc);
       const newSession: AccountSession = {
         username: acc.username,
-        token: acc.passwordHash.substring(0, 16),
+        token: result.token || '',
         loggedInAt: Date.now()
       };
       setSession(newSession);
@@ -101,7 +101,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setAccount(acc);
       const newSession: AccountSession = {
         username: acc.username,
-        token: acc.passwordHash.substring(0, 16),
+        token: result.token || '',
         loggedInAt: Date.now()
       };
       setSession(newSession);
@@ -117,13 +117,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   const syncAccountData = useCallback(async (profiles: UserProfile[], activeId: string): Promise<boolean> => {
-    if (!account) return false;
-    const ok = await saveAccountCloudProfiles(account, profiles, activeId);
+    if (!account || !session?.token) return false;
+    const ok = await saveAccountCloudProfiles(account, profiles, activeId, session.token);
     if (ok) {
       setAccount(prev => prev ? { ...prev, profiles, activeProfileId: activeId, updatedAt: Date.now() } : null);
     }
     return ok;
-  }, [account]);
+  }, [account, session?.token]);
 
   return (
     <AuthContext.Provider
